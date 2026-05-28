@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* TOP BAR */
+.topbar {
+    background: orange;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    font-size: 14px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: white;
+}
+
+.logo {
+    color: orange;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.donate-btn {
+    background: orange;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('bg.jpg') no-repeat center/cover;
+    position: relative;
+}
+
+.overlay {
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+}
+
+.overlay h1 {
+    color: orange;
+    font-size: 40px;
+}
+
+.overlay h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.overlay p {
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.btn {
+    background: orange;
+    padding: 10px 20px;   /* back to original size */
+    color: white;
+    text-decoration: none;
+    width: fit-content;   /* keeps button only as wide as text */
+    border-radius: 5px;   /* optional: rounded corners */
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: darkorange;
+}
+
+
+/* WHY NGO SECTION */
+.why-ngo {
+    background: #fff8e1;
+    border-left: 5px solid orange;
+    margin: 40px auto;
+    padding: 30px;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.why-ngo h2 {
+    color: orange;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.why-ngo p {
+    font-size: 18px;
+    color: #333;
+}
+
+/* ABOUT SECTION */
+.about {
+    margin: -20px auto 40px;
+    background: #ffffff;
+    max-width: 900px;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 2;
+}
+
+.about h2 {
+    color: orange;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.6;
+}
+/* CTA SECTION */
+.cta {
+    text-align: center;
+    padding: 50px 20px;   /* slightly reduced padding */
+    margin-bottom: 20px;  /* reduced margin before footer */
+}
+
+.cta h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.cta .btn {
+    background: orange;
+    padding: 10px 20px;   /* compact button size */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.cta .btn:hover {
+    background: darkorange;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;   /* slightly reduced padding */
+    font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .overlay {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .why-ngo, .about {
+        margin: 20px;
+        padding: 20px;
+    }
+}
